@@ -1,0 +1,48 @@
+.details{
+    padding: 30px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    
+}
+.details *{
+    margin: 5px 0;
+}
+.details label {
+    color: black;
+    display: block;
+    width: 100%;
+}
+.email-name-sec {
+    width: 100%;
+    display: flex;
+    gap: 20px;
+}
+
+.email-name-sec > div{
+    flex: 1;
+}
+.details input,textarea{
+    width: 100%;
+    padding: 12px 24px;
+    border: 1px solid #efefef;
+    border-radius: 5px;
+    display: block;
+    box-sizing: border-box;
+}
+.category-section{
+    padding: 0;
+    display: flex;
+    width: 100%;
+    align-items: end;
+}
+.details input:focus,textarea:focus{
+    outline: 1px solid rgb(70, 70, 237);
+}
+@media(max-width:770px){
+    .email-name-sec{
+        flex-direction: column;
+    }
+}
